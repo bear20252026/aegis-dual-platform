@@ -10,13 +10,17 @@
 # 2026-10-21 #240（Dependabot）：Pillow 12.3.0→13.0.0（清掉 dev 面 8 条告警，该面按 SP-216
 #   本就只告警不阻断）；pyinstaller 维持原 pin。本文件零 --hash=，安装走
 #   legacy-python-guard.yml 的宽松 `pip install -r`，故无散列链要重算（台账 §3.99 第 3 点）。
+# R9-B77（2026-12-10）：ruff 0.17.0→0.17.6 / mypy 2.4.0→2.4.1 / pytest 9.1.1→9.2.0，
+#   与根 requirements-ci.in 同批抬。起因：dependabot #259/#252/#251 各自只改了两把锁里的
+#   一把，被 PY-220 的 TestToolchainLocksAligned 判红（报「双锁版本漂移（dev vs ci.in）」）。
+#   这与 R9-B76 完全同型——是同一个坑第二次踩，不是偶发 flake；三个 PR 已关，改由本批两把一次对齐。
 # B7（第八轮 2026-10-08）：ruff 0.16.9→0.16.10 / mypy 2.3.1→2.4.0 随根
 # requirements-ci.in 同批 bump（PY-220 的对齐口径——两把锁必须同版本，否则
 # legacy-python-guard 与活跃树门禁跑的是两套规则）。
 # R9-B76（2026-10-16）：ruff 0.16.10→0.17.0 随根 requirements-ci.in 同批 bump——# Dependabot 那张 PR 只改了两把锁里的一把，被 PY-220 的对齐断言判红；本批把两把一次对齐。
-ruff==0.17.0
-mypy==2.4.0
+ruff==0.17.6
+mypy==2.4.1
 bandit==1.9.4
 pyinstaller==6.22.0
 Pillow==13.0.0
-pytest==9.1.1
+pytest==9.2.0
