@@ -28,7 +28,7 @@ pytest==9.1.1
 # pytest 步骤带 --cov 出报告（不设阈值，供补测排序）；coverage 随 pytest-cov
 # 树解算（coverage[toml]>=7.10.6），不单独 pin
 pytest-cov==7.1.0
-pyyaml==6.0.3
+pyyaml==6.0.4
 jsonschema==4.26.0
 rfc3339-validator==0.1.4
 pip-audit==2.10.1
