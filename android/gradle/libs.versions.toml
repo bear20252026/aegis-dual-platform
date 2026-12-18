@@ -8,7 +8,7 @@
 # 此前字面量散落（AD-154 只收敛了 app 依赖）
 agp = "9.4.1"
 kotlinComposePlugin = "2.4.21"
-gradleKtlintPlugin = "14.2.0"
+gradleKtlintPlugin = "15.0.1"
 detektPlugin = "1.23.8"
 # AndroidX
 # R8-DEPS-1（第八轮）：1.15.0 → 1.17.1（Google Maven maven-metadata 实测稳定线，
